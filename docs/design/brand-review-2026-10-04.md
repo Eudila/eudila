@@ -1,5 +1,7 @@
 # Brechas estéticas de eudila · revisión del 04/10/2026
 
+**18/12/2026 · acceso desde la landing:** «Probar la app» usa la acción secundaria de la portada, junto a «Sumate al piloto», y lleva a `/bienvenida` en `app.eudila.com`. La landing se publicó en Oracle. En Chrome sin sesión, a 320 y 1440 px, el enlace se activó con teclado y abrió la bienvenida. «Continuar con Google» inició el flujo de Supabase y redirigió a Google. La prueba terminó antes de ingresar una cuenta.
+
 **28/10/2026 · rueda de emociones:** se integra el recorrido por capas aprobado por el usuario sobre el tema claro vigente, conservando slider, mascota y tokens compartidos. Listas de 18 emociones positivas y seis sentimientos por color, filtro por ánimo, recorrido editable y selección final requerida también al volver a revisión. No cierra brechas estéticas globales. [Decisión y publicación](../decisiones/2026-10-28-rueda-emociones.md).
 
 **Integración para CD del 28/10/2026:** se conservaron en los workspaces actuales el guardado de cuenta y el botón Google blanco ya publicados. No cambia la identidad visual ni el estado de las brechas. Se comprobó el recorrido Next.js real con dos cuentas locales: guardar, recargar, otro navegador, consumidores, exportación, aislamiento y reintento tras respuesta perdida. La prueba generó nuevamente las capturas en `evidence/registros-cuenta-2026-10-27/`. [Plan del despliegue continuo](../plans/2026-10-28-vps-cd.md).
